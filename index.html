@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Blueflow fondation</title>
+    <meta charset="UTF-8">
+    <meta name="description" content=final assignment>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+    
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "CadMtKI-JNXgxVDGF",
+      });
+   })();
+</script>
+
+  </head>
+  <body>
+    <div class="nav">
+      <div class="logo">
+        <img src="images/logo.gif" alt="" width="335px" height="120px">
+      </div>
+      <ol>
+        <il>
+          <a href="donate.html">
+            <button>
+              <h2>Donate</h2>
+            </button>
+          </a>
+        </il>
+      </ol>
+    </div>
+    <div class="wrapper">
+      <div class="grid-home">
+        <div>
+          <h1> Giving everyone a fighting chance one life at a time</h1>
+          <p> A disease research charity website is an online platform run by a nonprofit organization dedicated to funding and advancing research for a specific illness or group of diseases. It typically shares information about the condition, ongoing studies, and breakthroughs, while also highlighting the charity’s mission, impact, and ways to get involved. Visitors can learn about donation options, fundraising events, volunteer opportunities, and patient support programs, making the site both an educational resource and a hub for community engagement and advocacy</p>
+          
+          <il>
+          <a href="donate.html">
+          </a>
+          </il>
+        </div>
+        <div>
+          <img src="images/jeshoots-com-l0j0DHVWcIE-unsplash.jpg" alt="video" width="1000px" height="600">
+        </div>
+      </div>
+      <hr>
+      
+         <main class="contact-container">
+    <h1>Donate</h1>
+    <h3 class="description">
+      How much would you like to donate.
+    </h3>
+
+    <form action="/contact" method="POST">
+      <div class="form-group">
+        <label for="name"><h3>Full name</h3></label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Your full name"
+          autocomplete="name"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email"><h3>Email Address</h3></label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          autocomplete="email"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="subject"><h3>Donation Amount</h3></label>
+        <select id="subject" name="donate" required>
+          <option value="">Select amount</option>
+          <option value="general">10$</option>
+          <option value="support">20$</option>
+          <option value="feedback">50$</option>
+          <option value="other">100$</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message"><h3>Message</h3></label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Write your message here..."
+          required
+        ></textarea>
+      </div>
+
+      <button type="button" onclick="sendEmail()">Send Message</button>
+    </form>
+        
+    </div>
+    <script type="text/javascript" src="email.js"></script>
+  </body>
+  
+  <footer>
+    <div class="grid-f">
+      <div>
+        <il>
+          <a href="index.html">Home</a>
+        </il>
+        <il>
+          <a href="about.html">about</a>
+        </il>
+      </div>
+      <div>
+        <il>
+          <a href="impact.html">Impact</a>
+        </il>
+        <il>
+          <a href="partners.html">Partners</a>
+        </il>
+      </div>
+      <div>
+        <p>Blueflowfoundation@gmail.com</p>
+        <p>860 Drummond StreetEast Orange, NJ 07017</p>
+        <p>phone:973-266-9945</p>
+        <p>&copy; 2026 MySite class.Com</p>
+      </div>
+      <div>
+        <img src="images/map.jpeg" alt="">
+      </div>
+    </div>
+  </footer>
+</html>
